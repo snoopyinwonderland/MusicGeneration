@@ -32,7 +32,7 @@ def describe(meter,upper,lower):
     return (meter,rh,lh) if rh and lh else None
 
 
-def part_bars(part,split):
+def part_bars(part,split,*,with_duration=False):
     div=1
     meter=None
     for m in part.findall('measure'):
@@ -51,11 +51,12 @@ def part_bars(part,split):
             if el.find('chord') is None:last,t=on,on+d
             extent=max(extent,on+d)
             step=el.findtext('pitch/step')
-            if step is None or el.find("tie[@type='stop']") is not None:continue
+            tied = el.find("tie[@type='stop']") is not None
+            if step is None or (tied and not with_duration):continue
             staff=int(el.findtext('staff','1')) if split else 1
             if staff in (1,2):
                 pitch=12*(1+int(el.findtext('pitch/octave')))+STEPS[step]+int(el.findtext('pitch/alter','0'))
-                groups[staff-1].append((on,pitch))
+                groups[staff-1].append((on,pitch,d,tied) if with_duration else (on,pitch))
         valid=(meter and re.fullmatch(r'\d+/\d+',meter) and extent==4*F(meter) and
                m.find('.//repeat') is None and m.find('.//ending') is None)
         yield (meter,groups) if valid else None

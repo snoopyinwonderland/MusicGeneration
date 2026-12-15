@@ -1,0 +1,64 @@
+# Phrase sketches in eighths. / separates alternative answers, | separates harmonic spans.
+# Each left-hand span gives a Roman figure, its actual voicing and a rhythm pattern.
+@3/4
+G5 F#5 E5:3 r ; I G2 B3 D4 b2 | vi6 G2 B3 E4 c2 r2
+F#5 G5 E5 F#5 D5:2 ; V6 F#3 A3 D4 b2 c2 c2
+E5 D5 C5:2 B4 C5 ; IV6 E3 G3 C4 b2 c2 c2
+D5:3 A4 B4 C5 ; V D3 F#3 A3 b2 c2 c2
+
+D5 C5 B4:3 r / D5 B4 G4:3 r / D5:2 C5 B4:2 r ; I6 B2 G3 D4 b2 c2 r2
+C5 D5 B4 C5 A4:2 ; ii A2 E3 C4 b2 c2 c2
+B4 C5 D5 E5 F#5:2 ; I6 B2 G3 D4 b2 c2 | V7 D3 A3 C4 c2
+G5:4 r2 ; I G2 B3 D4 b2 c2 r2
+
+B5 A5 G5:2 F#5 E5 ; vi E3 G3 B3 b2 c2 c2
+A5 G5 F#5:2 E5 D5 ; V D3 F#3 A3 b2 c2 c2
+G5 F#5 E5 D5 C5 B4 ; IV C3 G3 E4 b2 c2 | ii6 C3 A3 E4 c2
+A4:2 D5:2 r D5 ; V7 D3 F#3 C4 b2 c2 r2
+
+G5 F#5 E5:3 r ; I G2 B3 D4 b2 | vi6 G2 B3 E4 c2 r2
+F#5 G5 E5 F#5 D5 B4 ; V6 F#3 A3 D4 b2 c2 | I6 B2 G3 D4 c2
+C5 E5 D5 C5 B4 A4 ; IV C3 G3 E4 b2 | V7 D3 F#3 C4 c2 c2
+G4:4 r2 ; I G3 B3 D4 a4 r2
+
+@4/4
+r D5 D5:2 A4 Bb4 G4:2 ; i D3 F3 A3 b2 c2 | iv6 Bb2 D3 G3 b2 c2
+E4:3 F4 G4 A4 Bb4 G4 ; iiø65 G2 Bb2 D3 b2 c2 | iv G2 Bb3 D4 b2 c2
+A4:2 D5:2 C#5 D5 E5 D5 ; i6 F3 A3 D4 b2 c2 | V6 C#3 E3 A3 b2 c2
+C#5:2 B4 C#5 A4:3 r ; V A2 E3 C#4 b2 c2 b2 r2
+
+r D5 D5:2 A4 Bb4 C5:2 / r D5 D5:2 Bb4 A4 C5:2 / r D5:2 C5 Bb4 A4 C5:2 ; i D3 F3 A3 b2 c2 | VII6 E3 G3 C4 b2 c2
+F5:3 E5 D5 C5 Bb4 A4 ; III F3 A3 C4 b2 c2 | VI Bb2 D3 F3 b2 c2
+G4 A4 Bb4 G4 E4:2 C#4:2 ; iv G2 D3 Bb3 b2 c2 | V7 A2 E3 G3 b2 c2
+D4:6 r2 ; i D3 F3 A3 a4 u2 r2
+
+r A4 A4:2 F4 G4 A4 Bb4 ; III6 A2 C3 F3 b2 c2 | iv6 Bb2 D3 G3 b2 c2
+r C5 C5:2 A4 Bb4 C5 D5 ; VII C3 E3 G3 b2 c2 | i D3 F3 A3 b2 c2
+E5:2 F5:1/2 E5:1/2 D5 C#5 D5 E5 F5 ; iiø65 G2 Bb3 E4 b2 c2 | V7 A2 G3 C#4 b2 c2
+E5:2 D5 C#5 A4:2 r2 ; V A2 E3 C#4 b2 c2 b2 r2
+
+r D5 D5:2 A4 Bb4 G4:2 ; i D3 F3 A3 b2 c2 | iv6 Bb2 D3 G3 b2 c2
+E4:3 G4 Bb4 D5 G5 F5 ; iiø65 G2 Bb2 D3 b2 c2 | iv G2 Bb3 D4 b2 c2
+E5 D5 C#5 D5 E5:2 C#5:2 ; i64 A2 F3 D4 b2 c2 | V7 A2 G3 C#4 b2 c2
+D5:6 r2 ; i D3 F3 A3 a6 r2
+
+@6/8
+F#5 C#5 C#5 A4:3/2 F#4:1/2 A4 ; iii F#3 A3 C#4 b m u | I6 F#3 A3 D4 b m u
+B4 A4 B4 C#5:2 A4 ; IV G3 B3 D4 b m u | V A3 C#4 E4 b m u
+D5 E5 F#5 G5:3/2 E5:1/2 C#5 ; I6 F#3 A3 D4 b m u | V7 A2 G3 C#4 b m u
+E5:3 C#5:2 r ; V A2 E3 C#4 b m u c2 r
+
+F#5 D5 D5 B4:3/2 G4:1/2 B4 / F#5 C#5 C#5 B4:3/2 G4:1/2 B4 / F#5:2 D5 B4 G4 B4 ; I6 F#3 A3 D4 b m u | IV G3 B3 D4 b m u
+C#5 B4 C#5 D5:2 F#5 ; V A3 C#4 E4 b m u | I6 F#3 A3 D4 b m u
+E5 D5 B4 A4 B4 C#5 ; ii6 G3 B3 E4 b m u | V7 A2 G3 C#4 b m u
+D5:3 r2 A4 ; I D3 F#3 A3 a3 r3
+
+B4 F#4 F#4 D4:3/2 E4:1/2 F#4 ; vi B2 D3 F#3 b m u c2 r
+D5 A4 A4 F#4:3/2 G4:1/2 A4 ; I D3 F#3 A3 b m u c2 r
+G4 B4 D5 E5 F#5 G5 ; IV G2 B3 D4 b m u | ii6 G2 B3 E4 b m u
+E5:2 C#5 E5:2 r ; V7 A2 G3 C#4 b m u c2 r
+
+F#5 C#5 C#5 A4:3/2 F#4:1/2 A4 ; iii F#3 A3 C#4 b m u | I6 F#3 A3 D4 b m u
+B4 A4 B4 D5 E5 F#5 ; IV G3 B3 D4 b m u | I6 F#3 A3 D4 b m u
+G5:3/2 E5:1/2 D5 C#5 B4 C#5 ; ii6 G3 B3 E4 b m u | V7 A2 G3 C#4 b m u
+D5:5 r ; I D3 F#3 A3 a5 r
