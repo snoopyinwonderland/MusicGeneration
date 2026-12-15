@@ -7,7 +7,7 @@ const WorkshopAudio = (() => {
     for(const node of nodes){try{node.stop()}catch{}}
     nodes=[];
   }
-  function events(engine,xml){
+  function events(engine,xml,softLeft=false){
     const parse=text=>new DOMParser().parseFromString(text,'application/xml');
     const doc=parse(xml), mei=parse(engine.getMEI()),routes=[],byId=new Map();
     const programs={25:'guitar',41:'violin',42:'viola',43:'cello',108:'gayageum'};
@@ -22,6 +22,10 @@ const WorkshopAudio = (() => {
     }
     for(const staff of mei.getElementsByTagName('staff')){
       for(const note of staff.getElementsByTagName('note'))byId.set(note.getAttribute('xml:id'),routes[Number(staff.getAttribute('n'))-1]);
+    }
+    const lower=new Set();
+    if(softLeft)for(const staff of mei.getElementsByTagName('staff')){
+      if(staff.getAttribute('n')==='2')for(const note of staff.getElementsByTagName('note'))lower.add(note.getAttribute('xml:id'));
     }
     const next=new Map(),ends=new Set();
     for(const tie of mei.getElementsByTagName('tie')){
@@ -41,6 +45,7 @@ const WorkshopAudio = (() => {
         if(tied)end=Math.max(end,tied.time+tied.duration);
       }
       result.push({start:n.time/1000,end:end/1000,pitch:n.pitch,bank:byId.get(id)||'piano'});
+      if(lower.has(id))result[result.length-1].left=true;
     }
     return result;
   }
@@ -67,8 +72,9 @@ const WorkshopAudio = (() => {
     for(const n of voices){
       const source=audio.createBufferSource(),gain=audio.createGain(),end=start+n.end;
       source.buffer=cache.get(n.url);source.playbackRate.value=2**((n.pitch-n.tone)/12);
-      source.connect(gain).connect(audio.destination);gain.gain.setValueAtTime(.30,start+n.start);
-      gain.gain.setValueAtTime(.30,end);gain.gain.exponentialRampToValueAtTime(.0001,end+.12);
+      const level=n.left ? .19 : .30;
+      source.connect(gain).connect(audio.destination);gain.gain.setValueAtTime(level,start+n.start);
+      gain.gain.setValueAtTime(level,end);gain.gain.exponentialRampToValueAtTime(.0001,end+.12);
       source.start(start+n.start);source.stop(end+.14);nodes.push(source);
     }
     timer=setTimeout(()=>{if(token===generation){stop();done()}},1000*Math.max(...voices.map(v=>v.end))+260);

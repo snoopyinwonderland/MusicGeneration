@@ -124,6 +124,8 @@ def write_studio(out):
         workshop=workshop.replace('<!-- LISTENING_PAIR -->','<a href="longing-pair.html">창가에 두고 온 말 · 그리움 프레이즈 A/B 듣기</a>')
     if (out/'mozart-cadences.html').is_file():
         workshop=workshop.replace('<!-- MOZART_CADENCES -->','<p><a href="mozart-cadences.html">모차르트풍 세 소품 · 종지 비교 듣기</a></p>')
+    if (out/'paired-piano.html').is_file():
+        workshop=workshop.replace('<!-- PAIRED_PIANO -->','<p><a href="paired-piano.html">양손의 대화 · 같은 선율로 반주 비교</a></p>')
     if (out/'phrase-development.html').is_file():
         workshop=workshop.replace('<!-- PHRASE_DEVELOPMENT -->','<p><a href="phrase-development.html">주제가 돌아오는 길 · 세 곡 전후 비교</a></p>')
     if (out/'classical-continuity.html').is_file():

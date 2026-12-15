@@ -47,9 +47,9 @@ import {mount} from './motif-input/motif-input.js';
     if(!engine.loadData(xml))throw Error('악보를 표시할 수 없습니다.');
     $('score').innerHTML=Array.from({length:engine.getPageCount()},(_,i)=>engine.renderToSVG(i+1)).join('');
   }
-  function render(xml){
+  function render(xml,softLeft=false){
     drawScore(xml);
-    activeNotes=WorkshopAudio.events(engine,xml);
+    activeNotes=WorkshopAudio.events(engine,xml,softLeft);
     $('play').disabled=!activeNotes.length;
   }
   function clear(){
@@ -77,7 +77,7 @@ import {mount} from './motif-input/motif-input.js';
         (await json('api/arrange',{id:work.id,instrument:kind})).xml;
     }
     const r=await fetch(xmlPath);if(!r.ok)throw Error('저장된 악보를 열 수 없습니다.');
-    const xml=await r.text();$('score').hidden=false;render(xml);
+    const xml=await r.text();$('score').hidden=false;render(xml,kind==='piano' && work.soft_left===true);
     piece=work;setClip(work.clip);
     for(const k of ['title','meter','tempo','bars'])$(k).value=work[k];
     KeyPicker.restore(work.key);
